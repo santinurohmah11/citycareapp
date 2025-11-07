@@ -1,8 +1,14 @@
+<<<<<<< HEAD
 # Directories
+=======
+>>>>>>> cec464c825bedfa1738b428ce4b44139c8a1d8b6
 .idea
 .vscode
 node_modules
 dist
+<<<<<<< HEAD
 
 # Files
 .env
+=======
+>>>>>>> cec464c825bedfa1738b428ce4b44139c8a1d8b6
